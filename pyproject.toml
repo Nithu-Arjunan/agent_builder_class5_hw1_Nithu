@@ -5,8 +5,10 @@ description = "NL-to-SQL pipeline + multi-tool agent notebooks."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "ddgs>=9.0.0",
     "dotenv>=0.9.9",
     "jupyter>=1.1.1",
+    "langchain-community>=0.4.1",
     "langchain-core>=1.3.3",
     "langchain-openai>=1.2.1",
     "pandas>=2.3.3",

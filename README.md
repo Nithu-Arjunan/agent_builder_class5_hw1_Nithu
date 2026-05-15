@@ -2,7 +2,7 @@
 
 Two notebooks. Run them in order. The first builds a fixed pipeline
 that translates English to SQL. The second turns it into a real
-ReAct agent that can choose between two tools.
+ReAct agent that can choose between local data tools and live web search.
 
 ## Architecture diagrams
 
